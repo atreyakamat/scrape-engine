@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+debug_*.png
+test_selectors.py
+inspect_skills.py
+debug_roles_list.py
+.env
